@@ -864,17 +864,17 @@
 &lt;note dur="16" class="#doubleFlag"/&gt;
 
 &lt;!-- Encoding of a simple classification for these notes --&gt;
-&lt;classDecls&gt;&#x2028;
+&lt;classDecls&gt;
     &lt;taxonomy&gt;
-        &lt;head&gt;Scribal habits&lt;/head&gt;&#x2028;    
+        &lt;head&gt;Scribal habits&lt;/head&gt;    
         &lt;category xml:id="twoFlags"&gt;
             &lt;desc&gt;A 16th note with two separate flags.&lt;/desc&gt;
-        &lt;/category&gt;&#x2028;
+        &lt;/category&gt;
         &lt;category xml:id="doubleFlag"&gt;
             &lt;desc&gt;A 16th note with a single flag with an extra curve.&lt;/desc&gt;
-        &lt;/category&gt;&#x2028;
+        &lt;/category&gt;
     &lt;/taxonomy&gt;
-&#x2028;&lt;/classDecls&gt;</egXML>
+&lt;/classDecls&gt;</egXML>
                         </figure>
                      </p>
                      <p>This is a very basic example of a classification, where the <gi scheme="MEI">classDecls</gi> would go into the 
@@ -953,7 +953,7 @@
                      <p>
                         <figure>
                            <head/>
-                           <egXML xmlns="http://www.tei-c.org/ns/Examples" rend="code" xml:space="preserve" valid="false">&lt;note&gt;
+                           <egXML xmlns="http://www.tei-c.org/ns/Examples" xmlns:ex="https://www.example.com/mei/proposals" rend="code" xml:space="preserve" valid="false">&lt;note&gt;
     &lt;ex:noteHead color="blue"/&gt;
     &lt;ex:stem color="red"/&gt;
     &lt;ex:flag color="green"/&gt;
@@ -998,24 +998,24 @@
                      <p>
                         <figure>
                            <head/>
-                           <egXML xmlns="http://www.tei-c.org/ns/Examples" rend="code" xml:space="preserve" valid="true">&lt;elementSpec ident="note" module="MEI.shared" mode="change"&gt;&#x2028;    
+                           <egXML xmlns="http://www.tei-c.org/ns/Examples" rend="code" xml:space="preserve" valid="true">&lt;elementSpec ident="note" module="MEI.shared" mode="change"&gt;    
     &lt;content&gt;
         &lt;rng:zeroOrMore&gt;
             &lt;rng:choice&gt;
-                &lt;rng:ref name="model.noteModifierLike"/&gt;&#x2028;
+                &lt;rng:ref name="model.noteModifierLike"/&gt;
                 &lt;!-- omitted for brevity --&gt;
                 &lt;rng:ref name="ex_noteHead"/&gt;
             &lt;/rng:choice&gt;
         &lt;/rng:zeroOrMore&gt;
     &lt;/content&gt;
-    &lt;remarks xml:lang="en"&gt;&#x2028;
+    &lt;remarks xml:lang="en"&gt;
         &lt;p&gt;
             The &lt;gi scheme="MEI"&gt;note&lt;/gi&gt; element may have an additional 
             &lt;gi&gt;noteHead&lt;/gi&gt; child element in our project, which
             is meant to …
-        &lt;/p&gt;&#x2028;
+        &lt;/p&gt;
     &lt;/remarks&gt;
-&#x2028;&lt;/elementSpec&gt;
+&lt;/elementSpec&gt;
 </egXML>
                         </figure>
                      </p>
@@ -1061,12 +1061,12 @@
                            <head/>
                            <egXML xmlns="http://www.tei-c.org/ns/Examples" rend="code" xml:space="preserve" valid="true">&lt;attDef ident="headColor" usage="opt" mode="add"
     ns="https://www.example.com/mei/proposals"&gt;
-    &lt;gloss xml:lang="en"&gt;Color of a noteHead.&lt;/gloss&gt;&#x2028;
+    &lt;gloss xml:lang="en"&gt;Color of a noteHead.&lt;/gloss&gt;
     &lt;desc xml:lang="en"&gt;Describes the color of a note head.&lt;/desc&gt;
-    &lt;datatype&gt;&#x2028;
-        &lt;rng:ref name="data.COLOR"/&gt;&#x2028;
+    &lt;datatype&gt;
+        &lt;rng:ref name="data.COLOR"/&gt;
     &lt;/datatype&gt;
-&#x2028;&lt;/attDef&gt;
+&lt;/attDef&gt;
 </egXML>
                         </figure>
                      </p>
@@ -1075,7 +1075,7 @@
                      <p>
                         <figure>
                            <head/>
-                           <egXML xmlns="http://www.tei-c.org/ns/Examples" rend="code" xml:space="preserve" valid="true">&lt;note ex:headColor="blue"/&gt;</egXML>
+                           <egXML xmlns="http://www.tei-c.org/ns/Examples" xmlns:ex="https://www.example.com/mei/proposals" rend="code" xml:space="preserve" valid="true">&lt;note ex:headColor="blue"/&gt;</egXML>
                         </figure>
                      </p>
                      <p>Using ODD customizations, it is also possible to restrict or extend allowed values of attributes. While this is not
