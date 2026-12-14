@@ -21,7 +21,7 @@
 <?xml-model href="../source/validation/mei_odds.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../source/validation/mei-source.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <?xml-model href="../source/validation/mei-purify.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<!--canonicalized: 2026-11-27T16:12:05.115875296+01:00-->
+<!--canonicalized: 2026-12-14T22:29:02.078684334+01:00-->
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rng="http://relaxng.org/ns/structure/1.0" xmlns:sch="http://purl.oclc.org/dsdl/schematron" xmlns:xi="http://www.w3.org/2001/XInclude" version="5.0" rend="book" xml:lang="en">
    <teiHeader>
       <fileDesc>
@@ -16908,8 +16908,33 @@ or
                <head>SVG</head>
                <p>In order to use Scalable Vector Graphics (SVG) in MEI, a new <hi rend="italic">module</hi> needs to be
                   compiled into ODD (see <ptr target="#meiCustomization"/> for an
-                  introduction on how to do that). In order to do that, you need to enter the
-                  following <gi scheme="TEI">moduleRef</gi> into the <gi scheme="TEI">schemaSpec</gi> of your ODD file:</p>
+                  introduction on how to do that). The customizations <emph>mei-all</emph>,
+                  <emph>mei-all_anyStart</emph>, <emph>mei-CMN</emph>, <emph>mei-Mensural</emph> and
+                  <emph>mei-Neumes</emph> (see <ptr target="#meiCustomizations"/>) already include
+                  SVG. They all reference the same definition, which is kept in
+                  the file <ident type="file">source/svg/svg-include.xml</ident>, by entering the
+                  following <gi scheme="TEI">specGrpRef</gi> into the <gi scheme="TEI">schemaSpec</gi> of the ODD file:</p>
+               <p>
+                  <figure>
+                     <head/>
+                     <egXML xmlns="http://www.tei-c.org/ns/Examples" rend="code noBase noLang" xml:space="preserve">&lt;?xml-model href="../../validation/mei_odds.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?&gt;
+&lt;?xml-model href="../../validation/mei_odds.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?&gt;
+&lt;?xml-model href="../../validation/mei-customizations.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?&gt;
+&lt;specGrp xmlns="http://www.tei-c.org/ns/1.0"&gt;
+  &lt;?edit-start?&gt;
+  &lt;specGrpRef target="../source/svg/svg-include.xml"/&gt;
+  &lt;?edit-end?&gt;
+&lt;/specGrp&gt;
+</egXML>
+                  </figure>
+               </p>
+               <p>The same <gi scheme="TEI">specGrpRef</gi> can be used in your own customization,
+                  as long as it is stored in the <ident type="file">customizations</ident> folder of
+                  the MEI repository or another folder on the same level: the location of the SVG
+                  schema given in <ident type="file">svg-include.xml</ident> is resolved relative to
+                  the customization, not relative to <ident type="file">svg-include.xml</ident>. For
+                  a customization stored elsewhere, enter the following <gi scheme="TEI">moduleRef</gi> into the <gi scheme="TEI">schemaSpec</gi> of your ODD file
+                  instead:</p>
                <p>
                   <figure>
                      <head/>
@@ -16929,8 +16954,7 @@ or
 &lt;/specGrp&gt;</egXML>
                   </figure>
                </p>
-               <p>With this addition, which can be added to any of the provided customizations of
-                  MEI (see <ptr target="#meiCustomizations"/>), the <ref target="https://www.w3.org/TR/SVG11/struct.html#SVGElement">&lt;svg&gt;</ref>
+               <p>With either addition, the <ref target="https://www.w3.org/TR/SVG11/struct.html#SVGElement">&lt;svg&gt;</ref>
                   element becomes available everywhere `model.graphicLike` (<abbr>i.e.</abbr>, the <gi scheme="MEI">graphic</gi> element) is currently allowed, that is: inside of <gi scheme="MEI">fig</gi>, <gi scheme="MEI">incip</gi>, <gi scheme="MEI">surface</gi>, and <gi scheme="MEI">zone</gi>.</p>
                <p> In the following example, an <ref target="https://www.w3.org/TR/SVG11/paths.html#PathElement">&lt;svg:path&gt;</ref> element is inserted into a <gi scheme="MEI">surface</gi>. It would now be possible for measures or other music features to
                   point to the rectangular <gi scheme="MEI">zone</gi> in MEI namespace, or the fancy

@@ -1,68 +1,63 @@
 <?xml version="1.0" encoding="utf-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rng="http://relaxng.org/ns/structure/1.0" xmlns:sch="http://purl.oclc.org/dsdl/schematron" xmlns:xi="http://www.w3.org/2001/XInclude" xml:base="file:/opt/docker-mei/music-encoding/customizations/mei-all.xml"><?TEIVERSION MEI 6.0-dev?>
-  <teiHeader><fileDesc>
-      <titleStmt>
-          <title level="m" type="main">Music Encoding Initiative Guidelines</title>
-          <title level="a" type="main">All Customization</title>
-          <title level="a" type="short">MEI All</title>
-        <respStmt>
-          <resp>Authored by</resp>
-          <name xml:id="PR" role="pbd">Perry Roland</name>
-        </respStmt>
-        <respStmt>
-          <resp>Revisions</resp>
-          <name xml:id="JK">Johannes Kepper</name>
-        </respStmt>
-        <respStmt>
-          <resp>Revisions</resp>
-          <name xml:id="BWB">Benjamin W. Bohl</name>
-        </respStmt>
-      </titleStmt>
-      <editionStmt>
-        <edition>MEI 6.0-dev</edition>
-      </editionStmt>
-      <publicationStmt>
-        <publisher>Music Encoding Initiative (MEI) Board</publisher>
-        <availability>
-          <licence target="https://opensource.org/license/ECL-2.0/">Licensed under the Educational Community License version 2.0</licence>
-        </availability>
-      </publicationStmt>
-      <sourceDesc>
-        <p/>
-      </sourceDesc>
-    </fileDesc><profileDesc>
-        <abstract><p>A customization integrating all aspects of MEI.</p></abstract>
-        <textClass>
-            <keywords>
-                <term>validation</term>
-                <term>testing</term>
-            </keywords>
-        </textClass>
-    </profileDesc><revisionDesc>
-      <change n="3" when="2025-05-03" who="#BWB">
-        <desc>Restructure titles in titleStmt (series, main, short). Add abstract and textClass.</desc>
-      </change>
-      <change n="2" when="2025-02-07" who="#JK">
-        <desc>Adjusting to allow documentation of this customization.</desc>
-      </change>
-      <change n="1" when="2014-12-04" who="#PR">
-        <desc>Creation of the initial ODD.</desc>
-      </change>
-    </revisionDesc></teiHeader>
-  <text>
-    <front>
-      <divGen type="toc"/>
-    </front>
-    <body>
-      <div xml:id="customizationDocs" type="customizationDocs">
-        <!--MEI All needs no separate documentation… <head>MEI All</head>
+    <teiHeader><fileDesc>
+            <titleStmt>
+                <title level="m" type="main">Music Encoding Initiative Guidelines</title>
+                <title level="a" type="main">All Customization</title>
+                <title level="a" type="short">MEI All</title>
+                <respStmt>
+                    <resp>Authored by</resp>
+                    <name xml:id="PR" role="pbd">Perry Roland</name>
+                </respStmt>
+                <respStmt>
+                    <resp>Revisions</resp>
+                    <name xml:id="JK">Johannes Kepper</name>
+                </respStmt>
+                <respStmt>
+                    <resp>Revisions</resp>
+                    <name xml:id="BWB">Benjamin W. Bohl</name>
+                </respStmt>
+            </titleStmt>
+            <editionStmt>
+                <edition>MEI 6.0-dev</edition>
+            </editionStmt>
+            <publicationStmt>
+                <publisher>Music Encoding Initiative (MEI) Board</publisher>
+                <availability>
+                    <licence target="https://opensource.org/license/ECL-2.0/">Licensed under the Educational Community License version 2.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <p/>
+            </sourceDesc>
+        </fileDesc><profileDesc>
+            <abstract>
+                <p>A customization integrating all aspects of MEI.</p>
+            </abstract>
+            <textClass>
+                <keywords>
+                    <term>validation</term>
+                    <term>testing</term>
+                </keywords>
+            </textClass>
+        </profileDesc><revisionDesc>
+            <change n="3" when="2025-05-03" who="#BWB"> <desc>Restructure titles in titleStmt (series, main, short). Add abstract and textClass.</desc> </change>
+            <change n="2" when="2025-02-07" who="#JK"> <desc>Adjusting to allow documentation of this customization.</desc> </change>
+            <change n="1" when="2014-12-04" who="#PR"> <desc>Creation of the initial ODD.</desc> </change>
+        </revisionDesc></teiHeader>
+    <text>
+        <front>
+            <divGen type="toc"/>
+        </front>
+        <body>
+            <div xml:id="customizationDocs" type="customizationDocs">
+                <!--MEI All needs no separate documentation… <head>MEI All</head>
         <div xml:id="mei-allDocs" type="div1">
           <head>Preface</head>
           <p>This is the specific documentation for the MEI All customization…</p>
-        </div>-->
-      </div>
-      <div xml:id="mei-generalDocs" type="sourceRefs">
-        <head>General Documentation of MEI</head>
-        <div xml:id="introduction" type="div1" xml:base="../source/docs/01-introduction.xml" xml:lang="en">
+        </div>--> </div>
+            <div xml:id="mei-generalDocs" type="sourceRefs">
+                <head>General Documentation of MEI</head>
+                <div xml:id="introduction" type="div1" xml:base="../source/docs/01-introduction.xml" xml:lang="en">
             <head>Introduction to MEI</head>
             <p>Welcome to the MEI Guidelines. They provide documentation for the Music Encoding
                Initiative’s framework for describing music notation documents. This includes both a
@@ -1127,7 +1122,7 @@
                   with MEI instances in various contexts. These tools are available from the <ref target="https://music-encoding.org/resources/tools.html">https://music-encoding.org/resources/tools.html</ref> website.</p>
             </div>
          </div>
-        <div xml:id="shared" type="div1" xml:base="../source/docs/02-shared.xml" xml:lang="en">
+                <div xml:id="shared" type="div1" xml:base="../source/docs/02-shared.xml" xml:lang="en">
             <head>Shared Concepts in MEI</head>
             <p>This chapter describes basic principles and shared concepts of MEI. Besides giving a general understanding of the basic structures of an MEI file it tries to introduce elements, models, and attributes that are part of the MEI.shared module, describe their use or at least point to chapters of these guidelines or tutorials that describe their use and application.</p>
             <div xml:id="sharedStructuralElements" type="div2">
@@ -2492,7 +2487,7 @@
                </div>
             </div>
          </div>
-        <div xml:id="metadata" type="div1" xml:base="../source/docs/03-metadata.xml" xml:lang="en">
+                <div xml:id="metadata" type="div1" xml:base="../source/docs/03-metadata.xml" xml:lang="en">
             <head>Metadata in MEI</head>
             <div xml:id="headerintro" type="div2">
                <head>Introduction</head>
@@ -5609,7 +5604,7 @@ or
                </div>
             </div>
          </div>
-        <div xml:id="cmn" type="div1" xml:base="../source/docs/04-cmn.xml" xml:lang="en">
+                <div xml:id="cmn" type="div1" xml:base="../source/docs/04-cmn.xml" xml:lang="en">
             <head>Repertoire: Common Music Notation</head>
             <p>The module described in this chapter offers the means to describe music in so-called <q>Common Music Notation</q> (CMN, sometimes referred to as <q>Common Western Music Notation</q>). For this purpose, it provides a number of special elements and adds several attribute classes to elements from the <ptr target="#shared"/> module.</p>
             <div xml:id="cmnintro" type="div2">
@@ -9107,7 +9102,7 @@ or
                </div>
             </div>
          </div>
-        <div xml:id="mensural" type="div1" xml:base="../source/docs/05-mensural.xml" xml:lang="en">
+                <div xml:id="mensural" type="div1" xml:base="../source/docs/05-mensural.xml" xml:lang="en">
             <head>Repertoire: Mensural Notation</head>
             <p>This chapter describes the module for encoding mensural notation from the late 13th century to about 1600. Historically, mensural notation preceded the development of Common Music Notation (CMN) and it included a wide range of features that persist in CMN and that can be encoded in a standard manner in MEI. In mensural notation, pitches are notated as in CMN, leaving out here the major exception of <hi rend="italic">musica ficta</hi>. The pitch is given by the position of the note on the staff and the current clef as in CMN, and the mensural module introduces no modification to MEI regarding how pitches are encoded.</p>
             <p>There are a number of differences, however, in the representation of duration in mensural notation. The mensural module introduces specific attribute values for notes and rests for appropriately encoding mensural durations. One of the main differences is that the duration of a note is not determined by its symbol, but also by the meter and the context in which the symbol appears in relation to other notes and rests in the same voice. The meter is given by one of the 16 mensural <hi rend="italic">species</hi> provided by four levels of division: <hi rend="italic">modus major</hi>, <hi rend="italic">modus minor</hi>, <hi rend="italic">tempus</hi> and <hi rend="italic">prolatio</hi>. In the case of triple meter and depending on the specific context where the note is positioned, certain rules must be applied in order to determine the duration of a note. In these cases, encoding both the sign and its actual duration is highly recommended (as will be shown in <ptr target="#mensuralNotes"/>).</p>
@@ -10384,7 +10379,7 @@ or
                </div>
             </div>
          </div>
-        <div xml:id="neumes" type="div1" xml:base="../source/docs/06-neumes.xml" xml:lang="en">
+                <div xml:id="neumes" type="div1" xml:base="../source/docs/06-neumes.xml" xml:lang="en">
             <head>Repertoire: Neume Notation</head>
             <p>This chapter describes the elements, model classes, and attribute classes that are part of the MEI.neumes module.</p>
             <div xml:id="neumesRepertoire" type="div2">
@@ -11641,7 +11636,7 @@ or
                <p>MEI Guidelines v4, ch. 6: <ref target="https://music-encoding.org/guidelines/v4/content/neumes.html">Neume Notation</ref> introducing <gi scheme="MEI">nc</gi> as <q>neume component</q>.</p>
             </div>
          </div>
-        <div xml:id="tablature" type="div1" xml:base="../source/docs/07-tablature.xml" xml:lang="en">
+                <div xml:id="tablature" type="div1" xml:base="../source/docs/07-tablature.xml" xml:lang="en">
             <head>Repertoire: String Tablature</head>
             <p>This chapter describes the MEI.stringtab module (which will be renamed to MEI.tablature in a future version). The MEI.stringtab module is used to record basic tablature notation. It is designed primarily for plucked-string instruments, such as guitar and lute.</p>
             <div xml:id="tablature-staffdef" type="div2">
@@ -12318,7 +12313,7 @@ or
                </div>
             </div>
          </div>
-        <div xml:id="lyricsperfdir" type="div1" xml:base="../source/docs/08-lyricsperfdir.xml" xml:lang="en">
+                <div xml:id="lyricsperfdir" type="div1" xml:base="../source/docs/08-lyricsperfdir.xml" xml:lang="en">
             <head>Lyrics and Performance Directions</head>
             <p>This chapter describes how to encode words and syllables in vocal notation. This text is typically written under a staff to indicate the text to be vocally performed. As such, this text should not be confused with other text on the score, for which see chapter <ptr target="#textencoding"/>.</p>
             <div xml:id="lyricsDesc" type="div2">
@@ -12608,7 +12603,7 @@ or
                <p>This section is supposed to explain stage directions and speeches in MEI drama.</p>
             </div>
          </div>
-        <div xml:id="textencoding" type="div1" xml:base="../source/docs/09-textencoding.xml" xml:lang="en">
+                <div xml:id="textencoding" type="div1" xml:base="../source/docs/09-textencoding.xml" xml:lang="en">
             <head>Text Encoding</head>
             <p>This chapter describes methods for encoding textual content with MEI. It is divided into section: One part deals with <ptr target="#textstructures"/> in MEI, the other with <ptr target="#text"/>. While the first covers structures of textual documents such as front matter or back matter, the latter describes how to mark up features and various entities within a text, such as names, tables or quotes. These features may appear both within data (a <gi scheme="MEI">fig</gi>ure scribbled as marginal <gi scheme="MEI">annot</gi>ation into a score by a bored second violin…) and metadata (a number of <gi scheme="MEI">date</gi>s within a text about the <gi scheme="MEI">creation</gi> of a work). Accordingly, many of the elements and models explained in this chapter are used to encode <ptr target="#metadata"/>. However, they should not be confused with the elements from the <ptr target="#lyricsperfdir"/> chapter, which deals with <hi rend="italic">performed</hi> text in MEI.</p>
             <p>Most of the elements described here take inspiration from encoding formats that deal primarily with text, such as HTML and the Text Encoding Initiative (TEI). These elements are provided to encode relatively basic textual information. For deeper encoding of text, these Guidelines recommend consideration of other text-specific encoding formats with embedded MEI markup.</p>
@@ -14193,7 +14188,7 @@ or
                </div>
             </div>
          </div>
-        <div xml:id="analysisharm" type="div1" xml:base="../source/docs/10-analysisharm.xml" xml:lang="en">
+                <div xml:id="analysisharm" type="div1" xml:base="../source/docs/10-analysisharm.xml" xml:lang="en">
             <head>Analysis Markup and Harmonies</head>
             <p>This chapter of the MEI Guidelines describes how the results of a musical analysis or harmonic information may be stored in MEI.</p>
             <div xml:id="analysis" type="div2">
@@ -14847,7 +14842,7 @@ or
                </div>
             </div>
          </div>
-        <div xml:id="scholarlyediting" type="div1" xml:base="../source/docs/11-scholarlyediting.xml" xml:lang="en">
+                <div xml:id="scholarlyediting" type="div1" xml:base="../source/docs/11-scholarlyediting.xml" xml:lang="en">
             <head>Scholarly Editing with MEI</head>
             <p>This chapter introduces markup targeting at digital scholarly editions of music. In <ptr target="#critApp"/>, the alignment of multiple sources / witnesses of the same musical text is discussed. <ptr target="#editTrans"/> covers editorial observations in and interventions to the text. <ptr target="#genetic"/> finally deals with the special requirements and needs of genetic editions in music.</p>
             <div xml:id="critApp" type="div2">
@@ -15708,7 +15703,7 @@ or
                </div>
             </div>
          </div>
-        <div xml:id="facsimilesperformances" type="div1" xml:base="../source/docs/12-facsimilesperformances.xml" xml:lang="en">
+                <div xml:id="facsimilesperformances" type="div1" xml:base="../source/docs/12-facsimilesperformances.xml" xml:lang="en">
             <head>Facsimiles and Performances</head>
             <p>MEI can be used to connect an encoding of some sort – either a transcription of existing material, or the specification of some expected output in some form – with existing sources. This existing material may be in different formats – music notation in any combination of print and manuscript, or audio or video footage. The concepts for establishing such connections between encoded music and source material is described in the following chapters.</p>
             <div xml:id="facsimiles" type="div2">
@@ -16162,7 +16157,7 @@ or
                </div>
             </div>
          </div>
-        <div xml:id="linkingdata" type="div1" xml:base="../source/docs/13-linkingdata.xml" xml:lang="en">
+                <div xml:id="linkingdata" type="div1" xml:base="../source/docs/13-linkingdata.xml" xml:lang="en">
             <head>Linking Data</head>
             <p>This chapter describes the use of elements in MEI for linking and referencing. This includes the elements, models, and attributes that are part of the MEI.ptrref module. This module contains declarations, techniques and approaches to establish references within a single MEI document, or to link out from one MEI document to another or to other external sources. This chapter also addresses possibilities to link into an MEI document from external sources which makes MEI highly interoperable and serviceable in the context of Linked (Open) Data approaches.</p>
             <div xml:id="links" type="div2">
@@ -16831,7 +16826,7 @@ or
                <p>The linkAlign module has been deprecated in MEI v3.</p>
             </div>
          </div>
-        <div xml:id="integration" type="div1" xml:base="../source/docs/14-integration.xml" xml:lang="en">
+                <div xml:id="integration" type="div1" xml:base="../source/docs/14-integration.xml" xml:lang="en">
             <head>Integrating MEI with other Standards and Formats</head>
             <p>In this chapter, the combination of MEI with other relevant formats in the field is
                covered. Here, the MEI Guidelines try to serve as Best Practice Recommendations; they
@@ -16864,8 +16859,33 @@ or
                <head>SVG</head>
                <p>In order to use Scalable Vector Graphics (SVG) in MEI, a new <hi rend="italic">module</hi> needs to be
                   compiled into ODD (see <ptr target="#meiCustomization"/> for an
-                  introduction on how to do that). In order to do that, you need to enter the
-                  following <gi scheme="TEI">moduleRef</gi> into the <gi scheme="TEI">schemaSpec</gi> of your ODD file:</p>
+                  introduction on how to do that). The customizations <emph>mei-all</emph>,
+                  <emph>mei-all_anyStart</emph>, <emph>mei-CMN</emph>, <emph>mei-Mensural</emph> and
+                  <emph>mei-Neumes</emph> (see <ptr target="#meiCustomizations"/>) already include
+                  SVG. They all reference the same definition, which is kept in
+                  the file <ident type="file">source/svg/svg-include.xml</ident>, by entering the
+                  following <gi scheme="TEI">specGrpRef</gi> into the <gi scheme="TEI">schemaSpec</gi> of the ODD file:</p>
+               <p>
+                  <figure>
+                     <head/>
+                     <egXML xmlns="http://www.tei-c.org/ns/Examples" rend="code noBase noLang" xml:space="preserve">&lt;?xml-model href="../../validation/mei_odds.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?&gt;
+&lt;?xml-model href="../../validation/mei_odds.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?&gt;
+&lt;?xml-model href="../../validation/mei-customizations.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?&gt;
+&lt;specGrp xmlns="http://www.tei-c.org/ns/1.0"&gt;
+  &lt;?edit-start?&gt;
+  &lt;specGrpRef target="../source/svg/svg-include.xml"/&gt;
+  &lt;?edit-end?&gt;
+&lt;/specGrp&gt;
+</egXML>
+                  </figure>
+               </p>
+               <p>The same <gi scheme="TEI">specGrpRef</gi> can be used in your own customization,
+                  as long as it is stored in the <ident type="file">customizations</ident> folder of
+                  the MEI repository or another folder on the same level: the location of the SVG
+                  schema given in <ident type="file">svg-include.xml</ident> is resolved relative to
+                  the customization, not relative to <ident type="file">svg-include.xml</ident>. For
+                  a customization stored elsewhere, enter the following <gi scheme="TEI">moduleRef</gi> into the <gi scheme="TEI">schemaSpec</gi> of your ODD file
+                  instead:</p>
                <p>
                   <figure>
                      <head/>
@@ -16885,8 +16905,7 @@ or
 &lt;/specGrp&gt;</egXML>
                   </figure>
                </p>
-               <p>With this addition, which can be added to any of the provided customizations of
-                  MEI (see <ptr target="#meiCustomizations"/>), the <ref target="https://www.w3.org/TR/SVG11/struct.html#SVGElement">&lt;svg&gt;</ref>
+               <p>With either addition, the <ref target="https://www.w3.org/TR/SVG11/struct.html#SVGElement">&lt;svg&gt;</ref>
                   element becomes available everywhere `model.graphicLike` (<abbr>i.e.</abbr>, the <gi scheme="MEI">graphic</gi> element) is currently allowed, that is: inside of <gi scheme="MEI">fig</gi>, <gi scheme="MEI">incip</gi>, <gi scheme="MEI">surface</gi>, and <gi scheme="MEI">zone</gi>.</p>
                <p> In the following example, an <ref target="https://www.w3.org/TR/SVG11/paths.html#PathElement">&lt;svg:path&gt;</ref> element is inserted into a <gi scheme="MEI">surface</gi>. It would now be possible for measures or other music features to
                   point to the rectangular <gi scheme="MEI">zone</gi> in MEI namespace, or the fancy
@@ -17183,12 +17202,12 @@ or
                </div>
             </div>
          </div>
-      </div>
-    </body>
-    <back>
-      <div>
-        <!-- Limit the set of possible start elements -->
-        <schemaSpec ident="mei-all" ns="http://www.music-encoding.org/ns/mei" prefix="mei_" start="mei meiHead meiCorpus music" source="/opt/docker-mei/music-encoding/build/mei-source_canonicalized_v6.0-dev.xml"><dataSpec rend="add" ident="data.ACCIDENTAL.WRITTEN" module="MEI">
+            </div>
+        </body>
+        <back>
+            <div>
+                <!-- Limit the set of possible start elements -->
+                <schemaSpec ident="mei-all" ns="http://www.music-encoding.org/ns/mei" prefix="mei_" start="mei meiHead meiCorpus music" source="/opt/docker-mei/music-encoding/build/mei-source_canonicalized_v6.0-dev.xml"><dataSpec rend="add" ident="data.ACCIDENTAL.WRITTEN" module="MEI">
       <desc xml:lang="en">Written accidental values.</desc>
       <content>
          <alternate minOccurs="1" maxOccurs="1"><dataRef key="data.ACCIDENTAL.WRITTEN.basic"/><dataRef key="data.ACCIDENTAL.WRITTEN.extended"/><dataRef key="data.ACCIDENTAL.aeu"/><dataRef key="data.ACCIDENTAL.persian"/></alternate>
@@ -38408,18 +38427,16 @@ or
          <memberOf key="att.xy"/>
       </classes>
    </classSpec><constraintSpec ident="set_ns" scheme="schematron" mode="add">
-            <constraint>
-              <sch:ns prefix="mei" uri="http://www.music-encoding.org/ns/mei"/>
-              <sch:ns prefix="xlink" uri="http://www.w3.org/1999/xlink"/>
-            </constraint>
-          </constraintSpec><moduleRef url="../source/svg11.rng" prefix="svg_">
-            <content>
-              <rng:define name="mei_model.graphicLike" combine="choice">
-                <ref xmlns="http://relaxng.org/ns/structure/1.0" name="svg_svg"/>
-              </rng:define>
-            </content>
-          </moduleRef><moduleSpec n="" ident="MEI"/><moduleSpec n="" ident="MEI.analytical"/><moduleSpec n="" ident="MEI.cmn"/><moduleSpec n="" ident="MEI.cmnOrnaments"/><moduleSpec n="" ident="MEI.corpus"/><moduleSpec n="" ident="MEI.critapp"/><moduleSpec n="" ident="MEI.drama"/><moduleSpec n="" ident="MEI.edittrans"/><moduleSpec n="" ident="MEI.externalsymbols"/><moduleSpec n="" ident="MEI.facsimile"/><moduleSpec n="" ident="MEI.figtable"/><moduleSpec n="" ident="MEI.fingering"/><moduleSpec n="" ident="MEI.frbr"/><moduleSpec n="" ident="MEI.genetic"/><moduleSpec n="" ident="MEI.gestural"/><moduleSpec n="" ident="MEI.harmony"/><moduleSpec n="" ident="MEI.header"/><moduleSpec n="" ident="MEI.lyrics"/><moduleSpec n="" ident="MEI.mensural"/><moduleSpec n="" ident="MEI.midi"/><moduleSpec n="" ident="MEI.msDesc"/><moduleSpec n="" ident="MEI.namesdates"/><moduleSpec n="" ident="MEI.neumes"/><moduleSpec n="" ident="MEI.performance"/><moduleSpec n="" ident="MEI.ptrref"/><moduleSpec n="" ident="MEI.shared"/><moduleSpec n="" ident="MEI.stringtab"/><moduleSpec n="" ident="MEI.text"/><moduleSpec n="" ident="MEI.usersymbols"/><moduleSpec n="" ident="MEI.visual"/></schemaSpec>
-      </div>
-    </back>
-  </text>
+                        <constraint> <sch:ns prefix="mei" uri="http://www.music-encoding.org/ns/mei"/> <sch:ns prefix="xlink" uri="http://www.w3.org/1999/xlink"/> </constraint>
+                    </constraintSpec><moduleRef url="../source/svg11.rng" prefix="svg_">
+          
+          <content>
+            <rng:define name="mei_model.graphicLike" combine="choice">
+              <ref xmlns="http://relaxng.org/ns/structure/1.0" name="svg_svg"/>
+            </rng:define>
+          </content>
+        </moduleRef><moduleSpec n="" ident="MEI"/><moduleSpec n="" ident="MEI.analytical"/><moduleSpec n="" ident="MEI.cmn"/><moduleSpec n="" ident="MEI.cmnOrnaments"/><moduleSpec n="" ident="MEI.corpus"/><moduleSpec n="" ident="MEI.critapp"/><moduleSpec n="" ident="MEI.drama"/><moduleSpec n="" ident="MEI.edittrans"/><moduleSpec n="" ident="MEI.externalsymbols"/><moduleSpec n="" ident="MEI.facsimile"/><moduleSpec n="" ident="MEI.figtable"/><moduleSpec n="" ident="MEI.fingering"/><moduleSpec n="" ident="MEI.frbr"/><moduleSpec n="" ident="MEI.genetic"/><moduleSpec n="" ident="MEI.gestural"/><moduleSpec n="" ident="MEI.harmony"/><moduleSpec n="" ident="MEI.header"/><moduleSpec n="" ident="MEI.lyrics"/><moduleSpec n="" ident="MEI.mensural"/><moduleSpec n="" ident="MEI.midi"/><moduleSpec n="" ident="MEI.msDesc"/><moduleSpec n="" ident="MEI.namesdates"/><moduleSpec n="" ident="MEI.neumes"/><moduleSpec n="" ident="MEI.performance"/><moduleSpec n="" ident="MEI.ptrref"/><moduleSpec n="" ident="MEI.shared"/><moduleSpec n="" ident="MEI.stringtab"/><moduleSpec n="" ident="MEI.text"/><moduleSpec n="" ident="MEI.usersymbols"/><moduleSpec n="" ident="MEI.visual"/></schemaSpec>
+            </div>
+        </back>
+    </text>
 </TEI>
